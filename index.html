@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#2f4a3b">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="買い物リスト">
+  <title>新居の買い物リスト</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" id="brandHome" aria-label="新居の買い物リスト トップへ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.8 12 3l9 7.8"/><path d="M5.5 9.6V21h13V9.6"/><path d="M9.5 21v-6h5v6"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">新居の買い物リスト</span>
+          <span class="brand-sub">住まいの支度を、家族みんなで。</span>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <div class="sync-pill" id="syncPill" role="status" aria-live="polite" title="家族の更新を自動で反映しています">
+          <span class="sync-dot" aria-hidden="true"></span>
+          <span id="syncLabel">読み込み中</span>
+          <span id="syncTime" class="sync-time"></span>
+        </div>
+        <button class="btn btn-primary btn-share" id="shareBtn" type="button">
+          <i data-lucide="user-plus" aria-hidden="true"></i>
+          <span class="share-long">家族と共有</span>
+          <span class="share-short">共有</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+    <div id="loading" class="boot-loading" role="status">
+      <span class="spinner spinner-lg" aria-hidden="true"></span>
+      <span>リストを読み込んでいます…</span>
+    </div>
+    <div id="error" class="boot-error" hidden></div>
+
+    <div id="content" hidden>
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow">NEW HOME CHECKLIST</p>
+          <h1 id="heroTitle">新しい暮らしの、はじまり。</h1>
+          <p class="hero-lead">必要なものを家族みんなで出し合って、抜け漏れのない引越し準備を。</p>
+          <div class="hero-total">
+            <span class="hero-total-label">合計見込み</span>
+            <strong id="heroTotal">¥0</strong>
+          </div>
+          <p class="hero-total-sub" id="heroTotalSub">購入済み ¥0 ・ 残り ¥0</p>
+        </div>
+        <div class="hero-ring-wrap">
+          <div class="hero-ring" id="heroRing" role="img" aria-label="購入済みの進捗"></div>
+          <span class="ring-caption" id="heroProgressText">0 / 0 品</span>
+        </div>
+      </section>
+
+      <section class="card add-card" id="addCard" aria-labelledby="addTitle">
+        <div class="add-head">
+          <div class="add-icon" aria-hidden="true"><i data-lucide="link-2"></i></div>
+          <div class="add-copy">
+            <p class="section-kicker">QUICK ADD</p>
+            <h2 id="addTitle">商品URLから追加</h2>
+            <p>商品ページのリンクを貼るだけ。商品名・価格・画像を読み取り、カテゴリを自動で分類してリストに追加します。</p>
+          </div>
+        </div>
+        <form id="urlForm" class="url-form" novalidate>
+          <div class="url-field">
+            <i data-lucide="link" aria-hidden="true"></i>
+            <input id="urlInput" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://www.ikea.com/jp/ja/p/..." aria-label="商品ページのURL">
+            <button class="field-clear" id="urlClear" type="button" hidden aria-label="URLを消去"><i data-lucide="x" aria-hidden="true"></i></button>
+          </div>
+          <button class="btn btn-primary btn-add" id="urlSubmit" type="submit">
+            <i data-lucide="sparkles" aria-hidden="true"></i>
+            <span id="urlSubmitLabel">取得して追加</span>
+          </button>
+        </form>
+        <div class="add-foot">
+          <p class="add-hint"><i data-lucide="shield-check" aria-hidden="true"></i><span>取得できない場合は、入力内容を引き継いで手動入力に切り替わります。</span></p>
+          <button class="link-btn" id="manualBtn" type="button"><i data-lucide="pen-line" aria-hidden="true"></i><span>手動で入力する</span></button>
+        </div>
+        <div id="urlStatus" class="url-status" role="status" aria-live="polite" hidden></div>
+        <div id="urlResult" class="url-result" hidden></div>
+      </section>
+
+      <section class="kpi-grid" id="kpiGrid" aria-label="金額と進捗のサマリー"></section>
+
+      <section class="card category-card" aria-labelledby="categoryTitle">
+        <header class="section-head">
+          <div>
+            <p class="section-kicker">BY CATEGORY</p>
+            <h2 id="categoryTitle">カテゴリ別の内訳</h2>
+          </div>
+          <p class="section-note">カテゴリを選ぶと、リストを絞り込めます</p>
+        </header>
+        <div id="categoryGrid" class="category-grid"></div>
+      </section>
+
+      <div class="content-grid">
+        <section class="list-column" aria-labelledby="listTitle">
+          <div class="list-head">
+            <div>
+              <p class="section-kicker">SHOPPING LIST</p>
+              <h2 id="listTitle">買うものリスト</h2>
+            </div>
+            <span class="list-count" id="listCount">0品</span>
+          </div>
+
+          <div class="toolbar">
+            <div class="status-tabs" id="statusTabs" role="group" aria-label="購入状態で絞り込み">
+              <button type="button" class="status-tab is-active" data-status="all" aria-pressed="true">すべて <span class="tab-count" id="countAll">0</span></button>
+              <button type="button" class="status-tab" data-status="unpurchased" aria-pressed="false">未購入 <span class="tab-count" id="countUnpurchased">0</span></button>
+              <button type="button" class="status-tab" data-status="purchased" aria-pressed="false">購入済み <span class="tab-count" id="countPurchased">0</span></button>
+            </div>
+            <div class="toolbar-selects">
+              <label class="select-wrap">
+                <span class="sr-only">カテゴリで絞り込み</span>
+                <select id="filterCategory"></select>
+                <i data-lucide="chevron-down" aria-hidden="true"></i>
+              </label>
+              <label class="select-wrap">
+                <span class="sr-only">優先度で絞り込み</span>
+                <select id="filterPriority">
+                  <option value="all">すべての優先度</option>
+                  <option value="must">必須のみ</option>
+                  <option value="nice">できればのみ</option>
+                </select>
+                <i data-lucide="chevron-down" aria-hidden="true"></i>
+              </label>
+              <label class="search-wrap">
+                <span class="sr-only">商品を検索</span>
+                <i data-lucide="search" aria-hidden="true"></i>
+                <input id="searchInput" type="search" placeholder="商品を検索" autocomplete="off">
+              </label>
+            </div>
+          </div>
+
+          <div id="listItems" class="item-list"></div>
+        </section>
+
+        <aside class="side-column" aria-label="共有と優先度">
+          <section class="card share-card">
+            <div class="share-illust" aria-hidden="true"><i data-lucide="users"></i></div>
+            <p class="section-kicker">FAMILY SHARE</p>
+            <h2>家族みんなで、同じリストを。</h2>
+            <p class="share-text">追加した商品や購入済みのチェックは、共有している家族の画面に自動で反映されます。</p>
+            <div class="share-live"><span class="live-dot" aria-hidden="true"></span><span>自動同期中</span><span class="dot-sep" aria-hidden="true"></span><span>更新 <span id="shareUpdated">—</span></span></div>
+            <button class="btn btn-primary btn-block" id="shareCardBtn" type="button"><i data-lucide="user-plus" aria-hidden="true"></i><span>家族を招待・共有する</span></button>
+          </section>
+
+          <section class="card priority-card" aria-labelledby="priorityTitle">
+            <header class="section-head compact">
+              <div>
+                <p class="section-kicker">PRIORITY</p>
+                <h2 id="priorityTitle">優先度の内訳</h2>
+              </div>
+            </header>
+            <div id="priorityBody"></div>
+          </section>
+
+          <section class="card install-card" aria-labelledby="installTitle">
+            <header class="section-head compact">
+              <div>
+                <p class="section-kicker">HOME SCREEN</p>
+                <h2 id="installTitle">iPadのホーム画面から開く</h2>
+              </div>
+            </header>
+            <p class="install-text">Safariの共有ボタンから「ホーム画面に追加」を選ぶと、アプリアイコンからすぐに開けます。</p>
+            <button class="btn btn-secondary btn-block" id="installGuideBtn" type="button"><i data-lucide="tablet-smartphone" aria-hidden="true"></i><span>追加手順を見る</span></button>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="footer-note">
+        <span>金額は税込・「価格 × 数量」で集計しています。</span>
+        <span>データ最終更新: <span id="footerUpdated">—</span></span>
+      </footer>
+    </div>
+  </main>
+
+  <!-- 商品の追加・編集 -->
+  <dialog id="itemDialog" class="dialog" aria-labelledby="itemDialogTitle">
+    <form id="itemForm" class="dialog-card dialog-form" novalidate>
+      <header class="dialog-head">
+        <div>
+          <p class="section-kicker" id="itemDialogKicker">ITEM</p>
+          <h2 id="itemDialogTitle">商品を編集</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-dialog="itemDialog" aria-label="閉じる"><i data-lucide="x" aria-hidden="true"></i></button>
+      </header>
+
+      <div class="dialog-body">
+        <div id="itemFormNotice" class="form-notice" role="status" hidden></div>
+        <input type="hidden" id="itemId" value="">
+
+        <div class="field">
+          <label for="itemName">商品名 <span class="req">必須</span></label>
+          <input id="itemName" name="name" type="text" maxlength="200" required autocomplete="off" placeholder="例：北欧風 3人掛けソファ">
+          <p class="field-error" id="errItemName" hidden></p>
+        </div>
+
+        <div class="form-row two">
+          <div class="field">
+            <label for="itemPrice">価格（税込） <span class="req">必須</span></label>
+            <div class="input-prefix">
+              <span aria-hidden="true">¥</span>
+              <input id="itemPrice" name="price" type="text" inputmode="numeric" autocomplete="off" placeholder="0">
+            </div>
+            <p class="field-error" id="errItemPrice" hidden></p>
+          </div>
+          <div class="field">
+            <label for="itemQty">数量</label>
+            <div class="qty-input">
+              <button type="button" id="qtyMinus" aria-label="数量を1つ減らす"><i data-lucide="minus" aria-hidden="true"></i></button>
+              <input id="itemQty" name="quantity" type="text" inputmode="numeric" autocomplete="off" value="1">
+              <button type="button" id="qtyPlus" aria-label="数量を1つ増やす"><i data-lucide="plus" aria-hidden="true"></i></button>
+            </div>
+            <p class="field-error" id="errItemQty" hidden></p>
+          </div>
+        </div>
+
+        <div class="form-row two">
+          <div class="field">
+            <label for="itemCategory">カテゴリ</label>
+            <div class="select-wrap">
+              <select id="itemCategory" name="category"></select>
+              <i data-lucide="chevron-down" aria-hidden="true"></i>
+            </div>
+            <p class="field-help" id="categoryHint">商品名を入力すると自動で分類します</p>
+          </div>
+          <div class="field">
+            <label id="priorityLabel">優先度</label>
+            <div class="segmented" role="radiogroup" aria-labelledby="priorityLabel">
+              <label><input type="radio" name="priority" value="must" checked><span><i data-lucide="flag" aria-hidden="true"></i>必須</span></label>
+              <label><input type="radio" name="priority" value="nice"><span>できれば</span></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="itemNotes">備考メモ <span class="opt">任意</span></label>
+          <textarea id="itemNotes" name="notes" rows="3" maxlength="500" placeholder="サイズ・色・買うお店など、家族に伝えたいこと"></textarea>
+        </div>
+
+        <details class="more-fields" id="itemMore">
+          <summary>商品ページURL・画像URLを編集</summary>
+          <div class="field">
+            <label for="itemUrl">商品ページURL <span class="opt">任意</span></label>
+            <input id="itemUrl" name="url" type="url" inputmode="url" autocomplete="off" placeholder="https://...">
+            <p class="field-error" id="errItemUrl" hidden></p>
+          </div>
+          <div class="field">
+            <label for="itemImage">商品画像URL <span class="opt">任意</span></label>
+            <input id="itemImage" name="image_url" type="url" inputmode="url" autocomplete="off" placeholder="https://...">
+            <p class="field-error" id="errItemImage" hidden></p>
+          </div>
+        </details>
+      </div>
+
+      <footer class="dialog-actions">
+        <button type="button" class="btn btn-text-danger" id="itemDeleteBtn" hidden><i data-lucide="trash-2" aria-hidden="true"></i><span>削除</span></button>
+        <div class="dialog-actions-right">
+          <button type="button" class="btn btn-secondary" data-close-dialog="itemDialog">キャンセル</button>
+          <button type="submit" class="btn btn-primary" id="itemSaveBtn">保存する</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- 家族と共有 -->
+  <dialog id="shareDialog" class="dialog share-dialog" aria-labelledby="shareDialogTitle">
+    <div class="dialog-card">
+      <header class="dialog-head">
+        <div>
+          <p class="section-kicker">FAMILY SHARE</p>
+          <h2 id="shareDialogTitle">家族と共有する</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-dialog="shareDialog" aria-label="閉じる"><i data-lucide="x" aria-hidden="true"></i></button>
+      </header>
+      <div class="dialog-body">
+        <div class="share-hero">
+          <div class="share-illust small" aria-hidden="true"><i data-lucide="users"></i></div>
+          <div>
+            <strong>同じリストを、家族の画面にも。</strong>
+            <p>追加・チェック・編集は、共有メンバーの画面に数秒で同期されます。</p>
+          </div>
+        </div>
+
+        <div class="share-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <div class="step-body">
+            <h3>共有リンクをコピー</h3>
+            <p>リンクを受け取った家族が、このリストを開けるようになります。</p>
+            <div class="copy-row">
+              <input id="shareLinkInput" type="text" readonly aria-label="共有リンク">
+              <button class="btn btn-primary" id="copyLinkBtn" type="button"><i data-lucide="copy" aria-hidden="true"></i><span>コピー</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="share-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <div class="step-body">
+            <h3>Gensparkの共有設定から家族を招待</h3>
+            <p>この画面の右上にあるGensparkの共有メニューを開き、家族のメールアドレスを<strong>編集できる権限（編集者）</strong>で追加してください。招待された家族も、追加・チェック・編集ができます。</p>
+          </div>
+        </div>
+
+        <div class="share-note">
+          <i data-lucide="info" aria-hidden="true"></i>
+          <p>閲覧のみのゲストは、自分が追加した項目だけが表示・編集されます。家族全員のリストを見て一緒に編集するには、編集者として招待してください。</p>
+        </div>
+      </div>
+      <footer class="dialog-actions dialog-actions-single">
+        <button class="btn btn-secondary btn-block" id="copyInviteBtn" type="button"><i data-lucide="message-circle" aria-hidden="true"></i><span>招待メッセージをコピー</span></button>
+      </footer>
+    </div>
+  </dialog>
+
+  <dialog id="installDialog" class="dialog share-dialog" aria-labelledby="installDialogTitle">
+    <div class="dialog-card">
+      <header class="dialog-head">
+        <div>
+          <p class="section-kicker">ADD TO HOME SCREEN</p>
+          <h2 id="installDialogTitle">ホーム画面に追加する</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-dialog="installDialog" aria-label="閉じる"><i data-lucide="x" aria-hidden="true"></i></button>
+      </header>
+      <div class="dialog-body">
+        <div class="share-hero">
+          <img class="install-app-icon" src="icons/icon.svg" alt="買い物リストのアプリアイコン">
+          <div>
+            <strong>ホーム画面のアイコンから、すぐに開けます。</strong>
+            <p>iPadのSafariで、この買い物リストをホーム画面に追加する手順です。</p>
+          </div>
+        </div>
+
+        <div class="share-step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <div class="step-body">
+            <h3>Safariでこのリストを開く</h3>
+            <p>Gensparkの画面をSafariで開いた状態にします。</p>
+          </div>
+        </div>
+
+        <div class="share-step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <div class="step-body">
+            <h3>Safariの共有ボタンをタップ</h3>
+            <p>アドレスバーの横にある共有ボタン（四角から上向きの矢印が出るアイコン）をタップします。</p>
+          </div>
+        </div>
+
+        <div class="share-step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <div class="step-body">
+            <h3>「ホーム画面に追加」を選ぶ</h3>
+            <p>共有メニューを下にスクロールし、「ホーム画面に追加」をタップします。</p>
+          </div>
+        </div>
+
+        <div class="share-step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <div class="step-body">
+            <h3>名前を確認して「追加」</h3>
+            <p>名前を「買い物リスト」などにして、右上の「追加」をタップします。ホーム画面にアプリアイコンが追加されます。</p>
+          </div>
+        </div>
+
+        <div class="share-note">
+          <i data-lucide="info" aria-hidden="true"></i>
+          <p>Gensparkの共有メニューではなく、Safariの共有ボタンを使います。追加されるのは、このページを開くためのホーム画面ショートカットです。</p>
+        </div>
+      </div>
+      <footer class="dialog-actions dialog-actions-single">
+        <button class="btn btn-primary btn-block" type="button" data-close-dialog="installDialog"><span>わかりました</span></button>
+      </footer>
+    </div>
+  </dialog>
+
+  <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="sections/core.js"></script>
+  <script src="sections/render.js"></script>
+  <script src="sections/main.js"></script>
+  <!-- Runs SECTIONS from main.js when a page has no init(); keep it last. -->
+  <script src="section-runner.js"></script>
+</body>
+</html>
